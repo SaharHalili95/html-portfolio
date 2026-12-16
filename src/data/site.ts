@@ -298,8 +298,8 @@ export const projects: Project[] = [
     imageKind: "phone",
     tagline: { en: "Study for a Linux certification on your phone", he: "להתכונן להסמכת לינוקס מהטלפון" },
     summary: {
-      en: "The idea is to study for a Linux certification from your phone, whenever you have a few minutes. 93 short units in 10 parts cover every LPIC-1 objective plus topics from RHCSA, LFCS, Linux Essentials, SUSE SCA and CompTIA Linux+, in English and Hebrew. It ends with six mock exams, and the original trivia game is still there for extra practice.",
-      he: "הרעיון הוא להתכונן להסמכת לינוקס מהטלפון, בכל פעם שיש כמה דקות פנויות. 93 יחידות קצרות ב-10 חלקים מכסות את כל יעדי LPIC-1 ונושאים מ-RHCSA, LFCS, Linux Essentials, SUSE SCA ו-CompTIA Linux+, בעברית ובאנגלית. בסוף יש שישה מבחני דמה, ומשחק הטריוויה המקורי נשאר לתרגול נוסף.",
+      en: "The idea is to study for a Linux certification from your phone, whenever you have a few minutes. 97 short units in 11 parts cover every LPIC-1 objective plus topics from RHCSA, LFCS, Linux Essentials, SUSE SCA and CompTIA Linux+, in English and Hebrew, and a seventh track, RHCE in Ansible, is being built. It ends with six mock exams, and the original trivia game is still there for extra practice.",
+      he: "הרעיון הוא להתכונן להסמכת לינוקס מהטלפון, בכל פעם שיש כמה דקות פנויות. 97 יחידות קצרות ב-11 חלקים מכסות את כל יעדי LPIC-1 ונושאים מ-RHCSA, LFCS, Linux Essentials, SUSE SCA ו-CompTIA Linux+, בעברית ובאנגלית, ומסלול שביעי, RHCE in Ansible, נמצא בבנייה. בסוף יש שישה מבחני דמה, ומשחק הטריוויה המקורי נשאר לתרגול נוסף.",
     },
     highlights: [
       {
